@@ -1,0 +1,4 @@
+CREATE sample_table KEY id FIELDS id: string, value: int
+INSERT id = record1, value = 1 INTO sample_table
+INSERT id = record2, value = 2 INTO sample_table
+SELECT id, value FROM sample_table

@@ -1,0 +1,483 @@
+{
+  "map_width": 9,
+  "map_height": 9,
+  "provinces": [
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": 0,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": 0,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Sand",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": 1,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Plain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Forest",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Mountain",
+      "owner": null,
+      "armies": []
+    },
+    {
+      "terrain": "Water",
+      "owner": null,
+      "armies": []
+    }
+  ],
+  "current_turn": 1,
+  "player_turn": 0,
+  "display_type": "Terrain",
+  "players": [
+    {
+      "id": 0,
+      "name": "swd",
+      "player_type": "Player",
+      "nation": {
+        "nation_type": "Crusaders",
+        "nation_stats": {
+          "attack": 8,
+          "health": 50,
+          "speed": 3,
+          "cost": 2
+        }
+      },
+      "buildings": [
+        {
+          "building_type": "Castle",
+          "x": 5,
+          "y": 3,
+          "owner": 0,
+          "level": 1
+        }
+      ],
+      "troops": [
+        {
+          "nation_type": "Crusaders",
+          "level": 1,
+          "stats": {
+            "attack": 8,
+            "health": 50,
+            "speed": 3,
+            "cost": 2
+          },
+          "quantity": 10,
+          "x": 5,
+          "y": 4,
+          "remaining_move": 0
+        }
+      ],
+      "gold": 80
+    },
+    {
+      "id": 1,
+      "name": "AI Opponent",
+      "player_type": "AI",
+      "nation": {
+        "nation_type": "OttomanEmpire",
+        "nation_stats": {
+          "attack": 5,
+          "health": 30,
+          "speed": 5,
+          "cost": 1
+        }
+      },
+      "buildings": [
+        {
+          "building_type": "Mosque",
+          "x": 0,
+          "y": 8,
+          "owner": 1,
+          "level": 1
+        }
+      ],
+      "troops": [],
+      "gold": 100
+    }
+  ],
+  "is_at_war": false,
+  "winner": null
+}
